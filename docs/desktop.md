@@ -43,7 +43,7 @@ missing Traditional Chinese recognizer is reported instead (needs the network fo
 `python3 src-tauri/scripts/scan_app_test.py <app or installer> [--add-chinese]` has the packaged app convert an English
 and a Chinese scan itself (its own uv and Python, no AI): on an English-only Windows the Chinese one waits with the
 missing-language hint, and with `--add-chinese` it is read once Windows adds Traditional Chinese recognition. CI
-(`.github/workflows/ci.yml`) runs the two checks, the child-process test, `pdf_queue_test.py`, `start_test.py` and `transcript_test.py` (a video's transcript
+(`.github/workflows/ci.yml`) runs the two checks, the child-process test, `tools/pdf_queue_test.py`, `tools/start_test.py` and `src-tauri/scripts/transcript_test.py` (a video's transcript
 into its note, over HTTP) on both, the self-test, the Mac and Windows
 builds, the launcher test on both, the Chinese-text test on Windows, and the scanned-PDF test on the Mac and twice on
 Windows (before and after adding Traditional Chinese text recognition), and `scan_app_test.py` on both packaged apps, on
