@@ -2,6 +2,8 @@
 
 [English](README.en.md)
 
+https://github.com/user-attachments/assets/158c554b-85bb-47fb-b84d-3b6365a778d6
+
 https://github.com/user-attachments/assets/9d3f1719-be15-413e-bc0c-395ed15e69ce
 
 Lumen 是在你自己電腦上執行的筆記 app。筆記和日記放在同一個資料夾。貼上網址，網頁就存成一篇筆記；PDF 也能轉成筆記。

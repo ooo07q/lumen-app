@@ -2,9 +2,11 @@
 
 [中文](README.md)
 
+https://github.com/user-attachments/assets/158c554b-85bb-47fb-b84d-3b6365a778d6
+
 https://github.com/user-attachments/assets/9d3f1719-be15-413e-bc0c-395ed15e69ce
 
-The captions in the video are in Chinese.
+The captions in both videos are in Chinese.
 
 Lumen is a notes app that runs on your own computer. Notes and a journal live in one folder. Paste a link and the web page is saved as a note. PDFs can become notes too.
 
