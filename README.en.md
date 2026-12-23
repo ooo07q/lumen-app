@@ -2,6 +2,10 @@
 
 [中文](README.md)
 
+https://github.com/user-attachments/assets/9d3f1719-be15-413e-bc0c-395ed15e69ce
+
+The captions in the video are in Chinese.
+
 Lumen is a notes app that runs on your own computer. Notes and a journal live in one folder. Paste a link and the web page is saved as a note. PDFs can become notes too.
 
 Connect an AI and it reads your notes and writes knowledge base pages from them. Each note gets a source page. People and ideas get pages of their own, and the pages link to each other. When two sources disagree, the AI records both sides. You ask a question, the AI answers from those pages, and any page it cites opens with a click. The AI writes only to the knowledge base. Your notes are never changed.
